@@ -6,8 +6,6 @@ Computer vision system for visual product search using real-time object detectio
 
 👉 **Live Application:** [shopvision-ecommerce.streamlit.app](https://shopvision-ecommerce.streamlit.app/)
 
-*(Add GIF or video demo here)*
-
 ---
 
 ## 🧠 How it works
